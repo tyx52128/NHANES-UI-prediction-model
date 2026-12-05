@@ -1,0 +1,17 @@
+"scenario","metric","ref","median","q2.5","q97.5","attenuation"
+"A_symmetric","AUC_refit",0.806,0.612,0.594,0.628,0.193
+"A_symmetric","AUC_frozen",0.806,0.609,0.592,0.626,0.197
+"A_symmetric","OR_RIDAGEYR",1.067,1.019,1.014,1.023,0.955
+"A_symmetric","OR_raceNon-Hispanic Black",1.733,1.163,1.031,1.313,0.671
+"A_symmetric","OR_BMXBMI",1.036,1.01,0.997,1.021,0.975
+"A_symmetric","OR_hypertension",1.198,1.046,0.932,1.227,0.873
+"A_symmetric","OR_stroke",1.352,1.258,0.997,1.498,0.931
+"A_symmetric","OR_depression_phq9",4.225,1.744,1.456,2.127,0.413
+"B_false_negative","AUC_refit",0.806,0.805,0.797,0.81,0.001
+"B_false_negative","AUC_frozen",0.806,0.804,0.796,0.81,0.001
+"B_false_negative","OR_RIDAGEYR",1.067,1.066,1.063,1.069,0.999
+"B_false_negative","OR_raceNon-Hispanic Black",1.733,1.69,1.552,1.845,0.975
+"B_false_negative","OR_BMXBMI",1.036,1.036,1.029,1.041,1
+"B_false_negative","OR_hypertension",1.198,1.204,1.136,1.286,1.004
+"B_false_negative","OR_stroke",1.352,1.34,1.205,1.508,0.991
+"B_false_negative","OR_depression_phq9",4.225,4.121,3.489,4.546,0.975

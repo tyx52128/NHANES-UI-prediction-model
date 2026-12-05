@@ -1,0 +1,10 @@
+﻿Analysis,n,Events,AUC,Key result
+Complete-case main model,"6,759",398,0.806,"Age, NHB, BMI, depression significant"
+MICE m = 20 (Rubin pooled),—,—,0.804 (0.803–0.806),"OR directions consistent; stroke 1.58, P = 0.006"
+Exclude DIQ code 3 (prediabetes),"6,620",384,0.804,"Diabetes OR 1.048 (0.797–1.368), null unchanged"
+Alternative ISI mapping,"6,759",398,0.806,Key OR identical
+Outcome ISI ≥8,"6,759",81,0.840,"Age 1.073, NHB 1.903, depression 7.009; BMI null"
+Validation recalibration,"6,388",510,0.803,Brier 0.0666 → 0.0661; minimal improvement
+Subgroup interactions (BH FDR),—,19 tests,—,No interaction FDR <0.05
+Simulation: 10% false-negative flip,"6,759",360,0.805 (0.797–0.810),"Key ORs retained 97.5–100%; depression 4.121, NHB 1.690, age 1.066"
+Simulation: 10% symmetric non-differential flip,"6,759",994,0.612 (0.594–0.628),"Attenuation toward null; depression 1.744, NHB 1.163, age 1.019"

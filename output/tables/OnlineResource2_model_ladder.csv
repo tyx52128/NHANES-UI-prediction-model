@@ -1,0 +1,7 @@
+﻿Model,Variables,AUC derivation,AUC validation,ΔAUC validation vs age-only
+M0 age,Age,0.766,0.782,0.000
+M1 demo,"Age, race, PIR",0.778,0.788,0.006
+M2 body,"Age, race, PIR, BMI",0.785,0.788,0.006
+M3 full,"Age, race, PIR, BMI, hypertension, diabetes, stroke, depression",0.806,0.803,0.021
+P1 simple,"Age, BMI, depression",0.796,0.797,0.015
+P2 parsimonious,"Age, race, BMI, depression",0.804,0.799,0.017

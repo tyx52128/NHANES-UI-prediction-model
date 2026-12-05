@@ -1,0 +1,10 @@
+proj <- "C:/Users/Administrator/Doubao/chats/2026-12-05/new-chat"
+dat <- readRDS(file.path(proj,"output/merged_deriv_val.rds"))
+cat("cols:\n"); print(names(dat))
+m6 <- readRDS(file.path(proj,"output/module6_fit.rds"))
+cat("\nm6 names:", paste(names(m6), collapse=", "), "\n")
+m7 <- readRDS(file.path(proj,"output/module7_val.rds"))
+cat("m7 names:", paste(names(m7), collapse=", "), "\n")
+cat("\ncc dim:", dim(m6$cc), " vcc dim:", dim(m7$vcc), "\n")
+print(table(m6$cc$ui_modsev))
+print(table(m7$vcc$ui_modsev))

@@ -1,0 +1,7 @@
+"Model","Variables","AUC_deriv","AUC_validation","n_deriv","events_deriv","DeltaAUC_vs_full_val"
+"M0_age",NA,0.766,0.782,6759,398,-0.021
+"M1_demo",NA,0.778,0.788,6759,398,-0.015
+"M2_body",NA,0.785,0.788,6759,398,-0.015
+"M3_full",NA,0.806,0.803,6759,398,0
+"P1_simple",NA,0.796,0.797,6759,398,-0.006
+"P2_pars",NA,0.804,0.799,6759,398,-0.004
