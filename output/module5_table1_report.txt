@@ -1,0 +1,92 @@
+模块5 加权基线 Table 1
+=======================
+
+--- 主表: 推导 vs 验证(年龄均值(SD); PIR/BMI/夜尿中位数(IQR); 分类 n(%); p=未调整 survey Wald/卡方) ---
+               Variable              Level Derivation 2007-2012
+ n (unweighted; events)                              8346 (467)
+            Age (years)                             46.3 (16.5)
+                    PIR                           3.1 (1.5–5.0)
+            BMI (kg/m²)                        27.8 (24.6–31.5)
+ Nocturia (times/night)                           1.0 (0.0–1.0)
+         Race/Ethnicity   Mexican American                 9.0%
+                            Other Hispanic                 5.5%
+                        Non-Hispanic White                68.1%
+                        Non-Hispanic Black                10.5%
+                         Other/Multiracial                 6.9%
+           Hypertension                 No                69.6%
+                                       Yes                30.4%
+               Diabetes                 No                91.1%
+                                       Yes                 8.9%
+                 Stroke                 No                97.4%
+                                       Yes                 2.6%
+  Depression (PHQ-9≥10)                 No                94.3%
+                                       Yes                 5.7%
+ Validation 2013-2018                    p
+           7834 (610)                 <NA>
+          47.2 (17.0)   0.0540688238824251
+        3.1 (1.6–5.0)    0.647870467751939
+     28.3 (25.0–32.5) 0.000449911111222002
+        1.0 (0.0–2.0)  0.00108962811060227
+                 9.5%    0.253669079650912
+                 6.2%                 <NA>
+                64.1%                 <NA>
+                10.6%                 <NA>
+                 9.5%                 <NA>
+                66.5%   0.0183230372374907
+                33.5%                 <NA>
+                88.0% 4.14685536628921e-06
+                12.0%                 <NA>
+                97.3%     0.69590512145778
+                 2.7%                 <NA>
+                94.0%    0.651779304038419
+                 6.0%                 <NA>
+
+--- 补充表: 推导队列按中重度 UI 分层 ---
+               Variable              Level    UI non-severe Moderate-severe UI
+         n (unweighted)                                7077                467
+            Age (years)                         45.6 (16.2)        62.1 (14.9)
+                    PIR                       3.2 (1.5–5.0)      2.8 (1.4–4.5)
+            BMI (kg/m²)                    27.8 (24.6–31.4)   29.3 (25.6–33.7)
+ Nocturia (times/night)                       1.0 (0.0–1.0)      2.0 (1.0–3.0)
+         Race/Ethnicity   Mexican American             9.1%               6.1%
+                            Other Hispanic             5.4%               3.7%
+                        Non-Hispanic White            68.8%              70.8%
+                        Non-Hispanic Black            10.0%              13.4%
+                         Other/Multiracial             6.6%               6.0%
+           Hypertension                 No            70.5%              41.9%
+                                       Yes            29.5%              58.1%
+               Diabetes                 No            91.7%              79.5%
+                                       Yes             8.3%              20.5%
+                 Stroke                 No            97.8%              88.4%
+                                       Yes             2.2%              11.6%
+  Depression (PHQ-9≥10)                 No            94.9%              79.6%
+                                       Yes             5.1%              20.4%
+                    p
+                 <NA>
+ 7.27857360351225e-40
+   0.0916626645764008
+ 0.000226554440934628
+ 3.68652877826757e-27
+ 1.80063620106602e-05
+                 <NA>
+                 <NA>
+                 <NA>
+                 <NA>
+ 4.39461614455184e-15
+                 <NA>
+ 1.89189852860719e-19
+                 <NA>
+ 1.10596373455162e-16
+                 <NA>
+ 5.81105820029541e-19
+                 <NA>
+
+--- 缺失计数(未加权) ---
+     cohort    n age_miss race_miss pir_miss bmi_miss hyp_miss dia_miss
+ derivation 8346        0         0      763      126       12        6
+ validation 7834        0         0      796      120       12        3
+ str_miss dep_miss nocturia_miss outcome_miss
+       16      860           791          802
+       10      654           571          577
+
+DIQ010 code 3(临界/前期) 例数:  387  (主分析归非糖尿病; 敏感性剔除复核)

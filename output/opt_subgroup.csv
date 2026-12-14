@@ -1,0 +1,15 @@
+"Subgroup","Level","n","Events","AUC"
+"Age band","20-39",2113,25,0.505
+"Age band","40-59",2056,97,0.724
+"Age band",">=60",2219,388,0.644
+"Race","Non-Hispanic White",2552,248,0.797
+"Race","Mexican American",892,55,0.823
+"Race","Other Hispanic",591,44,0.756
+"Race","Non-Hispanic Black",1352,130,0.787
+"Race","Other/Multiracial",1001,33,0.798
+"Diabetes","No",5388,339,0.809
+"Diabetes","Yes",1000,171,0.688
+"Hypertension","No",4027,198,0.802
+"Hypertension","Yes",2361,312,0.738
+"Depression","No",5973,429,0.798
+"Depression","Yes",415,81,0.74

@@ -1,0 +1,2 @@
+"Model","n_deriv","events_deriv","n_val","events_val","AUC_val","Slope","Intercept","OE","Brier"
+"Restricted >=40 sensitivity",4448,373,4275,485,0.742,0.908,0.112,1.28,0.094
