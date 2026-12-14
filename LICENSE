@@ -1,0 +1,16 @@
+License: Creative Commons Attribution 4.0 International (CC-BY-4.0)
+SPDX-License-Identifier: CC-BY-4.0
+
+Copyright (c) 2026 Yaxiong Tang, Yun Tan, Cheng Ren, The First People's Hospital of Neijiang.
+
+You are free to share and adapt this material for any purpose, provided that
+appropriate credit is given to the original authors, a link to the license is
+provided, and any changes are indicated.
+
+License deed:  https://creativecommons.org/licenses/by/4.0/
+Legal code:    https://creativecommons.org/licenses/by/4.0/legalcode
+
+Note: The archived package contains analysis code, derived result tables, fitted
+objects, and exported figures. Raw NHANES survey records are NOT redistributed;
+they remain subject to NCHS data-use policies and must be downloaded from
+https://wwwn.cdc.gov/nchs/nhanes/.
